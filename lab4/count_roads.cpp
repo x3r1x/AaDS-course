@@ -18,7 +18,7 @@
 
 Источники:
 1. Презентация Галочкина Владимира Ивановича - https://docs.google.com/presentation/d/1JVs6F_JKClJ36kgMVMK0Au0RTWebMWyP/edit?slide=id.p16#slide=id.p16
-2.
+2. Задача с поиском второго кратчайшего пути - https://medium.com/javarevisited/solve-the-second-shortest-path-problem-7c1082e85049
 
 */
 
@@ -30,7 +30,7 @@
 using namespace std;
 
 constexpr int MAX_EDGE_AMOUNT = 1000;
-constexpr int MAX_VALUE = INT_MAX / 4;
+constexpr int MAX_VALUE = INT_MAX / 2;
 
 struct Edge
 {
